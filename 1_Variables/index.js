@@ -78,4 +78,12 @@ let b;
         - Its is also block scope -> block {} -> the block without function
         - But variables declared with const must be initialized at the time of declaration
         - They cannot be re-declared or updated within their scope (not re-assigned)
+
+    ⁡⁢⁣⁣# Hoisting⁡
+        - Hoisting is a JavaScript mechanism where variables and function declarations are moved to the top of their containing scope during the compilation phase
+        - This means that you can use variables and functions before they are declared in the code     
+
+    ⁡⁢⁣⁣# TDZ (Temporal Dead Zone)⁡
+        - The period between entering a scope and the declaration of a variable
+        - During this time, the variable is not accessible and will throw a ReferenceError if accessed
 */

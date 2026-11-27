@@ -1,0 +1,21 @@
+
+⁡⁢⁣⁣## 𝗟𝗶𝘀𝘁 𝘁𝗵𝗲 𝗻𝗲𝘄 𝗳𝗲𝗮𝘁𝘂𝗿𝗲𝘀 𝗶𝗻𝘁𝗿𝗼𝗱𝘂𝗰𝗲𝗱 𝗶𝗻 𝗘𝗦𝟲 (𝗘𝗖𝗠𝗔𝗦𝗰𝗿𝗶𝗽𝘁 𝟮𝟬𝟭𝟱):
+⁡
+1. Let and Const: Block-scoped variable declarations.
+2. Arrow Functions: Shorter syntax for writing functions.
+3. Template Literals: String literals allowing embedded expressions.
+4. Default Parameters: Function parameters can have default values.
+5. Destructuring Assignment: Unpacking values from arrays or properties from objects into distinct variables
+6. Enhanced Object Literals: Shorthand syntax for defining object properties and methods.
+7. Classes: Syntactic sugar for creating constructor functions and prototypes.
+8. Modules: Support for importing and exporting modules.
+9. Promises: A new way to handle asynchronous operations.
+10. Generators: Functions that can be paused and resumed, allowing for lazy evaluation.
+11. Iterators: Objects that define a sequence and potentially a return value upon its termination.
+12. Symbols: A new primitive data type for unique identifiers.
+13. Map and Set: New collection types for storing unique values and key-value pairs.
+14. Spread and Rest Operators: Syntax for expanding or collecting elements in arrays and objects.
+15. for...of Loop: A new loop for iterating over iterable objects.
+
+-----
+

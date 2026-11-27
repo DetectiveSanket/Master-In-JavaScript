@@ -11,6 +11,9 @@ Both use the same API and both store values as **strings**.
 
 ---
 
+# What kind of data we stored in localStorage and in sessionStorage 
+  - 
+
 ## 1. The basic idea
 
 Think of storage as a small key-value cupboard:
